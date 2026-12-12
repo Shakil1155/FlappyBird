@@ -13,7 +13,7 @@ Flappy Bird is a 2D arcade game developed using Java. The player controls a bird
 
 ## Technologies Used
 - Java
-- Java Swing (if applicable)
+- Java Swing 
 - Eclipse IDE
 
 ## Team Members
